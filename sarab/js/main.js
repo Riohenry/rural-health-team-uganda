@@ -25,6 +25,7 @@ window.addEventListener('scroll', function() {
 document.querySelectorAll('a[href^="#"]').forEach(function(a) {
     a.addEventListener('click', function(e) {
         var href = this.getAttribute('href');
+        if (this.hasAttribute('data-donation-open')) return;
         if (href === '#') return;
         var t = document.querySelector(href);
         if (t) {
@@ -177,9 +178,6 @@ function openMenuPop(card) {
     document.getElementById('mpCat').textContent = cat;
     document.getElementById('mpTitle').textContent = title;
     document.getElementById('mpDesc').textContent = desc;
-    document.getElementById('mpDonate').href =
-        'mailto:ruralhealthteam141@gmail.com?subject=' +
-        encodeURIComponent('Donate to ' + title);
 
     menuPop.classList.add('open');
     document.body.style.overflow = 'hidden';
@@ -212,6 +210,97 @@ function closeMenuPop() {
     if (activeProgramCard) activeProgramCard.focus();
     activeProgramCard = null;
 }
+
+var donationDialog = document.getElementById('donationDialog');
+var donationReturnFocus = null;
+
+function openDonationDialog(program, trigger) {
+    donationReturnFocus = trigger;
+    if (menuPop.classList.contains('open')) {
+        if (menuPop.contains(trigger)) donationReturnFocus = activeProgramCard;
+        closeMenuPop();
+    }
+
+    document.getElementById('donationProgram').textContent =
+        program ? 'Your gift can support: ' + program : '';
+    document.getElementById('demoDonationForm').reset();
+    document.getElementById('demoPaymentStatus').textContent = '';
+    document.getElementById('demoPaymentStatus').classList.remove('visible');
+    document.getElementById('donationCopyStatus').textContent = '';
+    donationDialog.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    donationDialog.focus();
+    document.querySelector('.donation-box').scrollTop = 0;
+}
+
+function closeDonationDialog() {
+    donationDialog.classList.remove('open');
+    document.body.style.overflow = '';
+    if (donationReturnFocus && document.body.contains(donationReturnFocus)) {
+        donationReturnFocus.focus();
+    }
+    donationReturnFocus = null;
+}
+
+document.querySelectorAll('[data-donation-open]').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        var navCollapse = document.getElementById('navmenu');
+        if (navCollapse && navCollapse.classList.contains('show')) {
+            var bsCollapse = bootstrap.Collapse.getInstance(navCollapse);
+            if (bsCollapse) {
+                bsCollapse.hide();
+            } else {
+                navCollapse.classList.remove('show');
+            }
+        }
+        var program = this.id === 'mpDonate' && activeProgramCard ?
+            activeProgramCard.getAttribute('data-title') : '';
+        openDonationDialog(program, this);
+    });
+});
+
+document.getElementById('donationClose').addEventListener('click', closeDonationDialog);
+donationDialog.addEventListener('click', function(e) {
+    if (e.target === donationDialog) closeDonationDialog();
+});
+
+var demoDonationForm = document.getElementById('demoDonationForm');
+var demoPaymentStatus = document.getElementById('demoPaymentStatus');
+
+demoDonationForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var formData = new FormData(demoDonationForm);
+    var amount = Number(formData.get('amount'));
+    var network = formData.get('donationNetwork');
+    demoPaymentStatus.textContent = 'Demo only: ' + network + ' selected for UGX ' +
+        amount.toLocaleString('en-UG') +
+        '. No payment was made. This site is not connected to a payment provider.';
+    demoPaymentStatus.classList.add('visible');
+});
+
+demoDonationForm.addEventListener('input', function() {
+    demoPaymentStatus.textContent = '';
+    demoPaymentStatus.classList.remove('visible');
+});
+
+document.getElementById('copyDonationNumber').addEventListener('click', function() {
+    var numberInput = document.getElementById('donationNumber');
+    var status = document.getElementById('donationCopyStatus');
+    numberInput.focus();
+    numberInput.select();
+
+    if (!navigator.clipboard || !window.isSecureContext) {
+        status.textContent = 'Number selected. Copy it using your device controls.';
+        return;
+    }
+
+    navigator.clipboard.writeText(numberInput.value).then(function() {
+        status.textContent = 'MTN number copied.';
+    }).catch(function() {
+        status.textContent = 'Copy failed. Select and copy the number above.';
+    });
+});
 
 var contactForm = document.getElementById('contactForm');
 if (contactForm) {
@@ -334,6 +423,7 @@ document.getElementById('gpNext').addEventListener('click', function() {
 /*  ESC key closes everything */
 document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') {
+        closeDonationDialog();
         closeSearch();
         closeMenuPop();
         closeGal();

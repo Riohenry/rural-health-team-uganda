@@ -52,7 +52,7 @@
          <div class="container">
             <a class="navbar-brand" href="#">
                <div class="blogo">
-                  <div class="bico"><img src="./img/logo.jpeg" alt="" srcset=""></i></div>
+                  <div class="bico"><img src="img/logo.jpeg" alt="" srcset=""></i></div>
                   <div>
                      <div class="bname">RURAL<span>HEALTH</span></div>
                      <div class="bsub" style="color: blue;">TEAM UGANDA</div>
@@ -75,7 +75,7 @@
                <div class="d-flex align-items-center gap-1">
                   <!-- FIX 1: Search button -->
                   <button id="navSearchBtn" title="Search"><i class="fas fa-search"></i></button>
-                  <a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="nav-link nav-cta"><i class="fas fa-heart me-1"></i>DONATE NOW</a>
+                  <a href="#donationDialog" data-donation-open class="nav-link nav-cta"><i class="fas fa-heart me-1"></i>DONATE NOW</a>
                </div>
             </div>
          </div>
@@ -131,7 +131,7 @@
          ============================================================ -->
       <section id="hero">
          <div class="ngo-slider" aria-label="Rural Health Team Uganda highlights">
-            <div class="ngo-slide active" style="--slide-image:url('../img/111.jpg');">
+            <div class="ngo-slide active" style="--slide-image:url('../img/more/13.jpg');">
                <div class="ngo-overlay"></div>
                <div class="container ngo-slide-content">
                   <div class="ngo-copy">
@@ -139,7 +139,7 @@
                      <h1>Compassion in action.<br/><span>Health for every family.</span></h1>
                      <p>We work with communities in and around Tororo to improve access to essential healthcare and build a healthier future.</p>
                      <div class="ngo-actions">
-                        <a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="ngo-btn ngo-btn-primary">Support Our Work <i class="fas fa-arrow-right"></i></a>
+                        <a href="#donationDialog" data-donation-open class="ngo-btn ngo-btn-primary">Support Our Work <i class="fas fa-arrow-right"></i></a>
                         <a href="#about" class="ngo-btn ngo-btn-light">Discover Our Story</a>
                      </div>
                   </div>
@@ -150,7 +150,7 @@
                   </div>
                </div>
             </div>
-            <div class="ngo-slide" style="--slide-image:url('../img/about2.jpg');">
+            <div class="ngo-slide" style="--slide-image:url('../img/more/12.jpg');">
                <div class="ngo-overlay"></div>
                <div class="container ngo-slide-content">
                   <div class="ngo-copy">
@@ -169,7 +169,7 @@
                   </div>
                </div>
             </div>
-            <div class="ngo-slide" style="--slide-image:url('../img/banner-img.jpg');">
+            <div class="ngo-slide" style="--slide-image:url('../img/more/9.jpg');">
                <div class="ngo-overlay"></div>
                <div class="container ngo-slide-content">
                   <div class="ngo-copy">
@@ -177,7 +177,7 @@
                      <h1>Be part of a healthier<br/><span>Uganda.</span></h1>
                      <p>Your generosity helps us bring prevention, education and quality health services closer to rural communities.</p>
                      <div class="ngo-actions">
-                        <a href="mailto:ruralhealthteam141@gmail.com?subject=Donation%20to%20Rural%20Health%20Team%20Uganda" class="ngo-btn ngo-btn-primary">Ask How to Donate <i class="fas fa-arrow-right"></i></a>
+                        <a href="#donationDialog" data-donation-open class="ngo-btn ngo-btn-primary">Choose How to Donate <i class="fas fa-arrow-right"></i></a>
                         <a href="#blog" class="ngo-btn ngo-btn-light">Read Our Stories</a>
                      </div>
                   </div>
@@ -440,7 +440,7 @@
                </div>
             </div>
             <!-- end #mgrid -->
-            <div class="text-center mt-5"><a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="btn-red"><i class="fas fa-heart"></i>Support Our Programs</a></div>
+            <div class="text-center mt-5"><a href="#donationDialog" data-donation-open class="btn-red"><i class="fas fa-heart"></i>Support Our Programs</a></div>
          </div>
       </section>
 	  
@@ -454,9 +454,62 @@
                <div id="mpCat"></div>
                <div id="mpTitle"></div>
                <div id="mpDesc"></div>
-               <a class="mpaddcart" id="mpDonate" href="mailto:ruralhealthteam141@gmail.com?subject=Support%20a%20Rural%20Health%20Team%20Uganda%20program"><i class="fas fa-heart"></i>Donate to this Program</a>
-               <p class="mpdonate-note">Contact our team to arrange your contribution.</p>
+               <a class="mpaddcart" id="mpDonate" href="#donationDialog" data-donation-open><i class="fas fa-heart"></i>Donate to this Program</a>
+               <p class="mpdonate-note">MTN Mobile Money instructions are available; Airtel is not set up yet.</p>
             </div>
+         </div>
+      </div>
+      <div id="donationDialog" role="dialog" aria-modal="true" aria-labelledby="donationTitle" aria-describedby="donationNotice" tabindex="-1">
+         <div class="donation-box">
+            <button class="mpclose" id="donationClose" type="button" aria-label="Close donation checkout"><i class="fas fa-times"></i></button>
+            <span class="donation-kicker"><i class="fas fa-heart"></i> Support Rural Health Team Uganda</span>
+            <div class="demo-banner"><i class="fas fa-flask"></i> Demo checkout — no payment will be processed</div>
+            <h2 id="donationTitle">Choose your donation</h2>
+            <p id="donationProgram" class="donation-program"></p>
+            <p id="donationNotice">Try the donation checkout layout. Selecting a network and amount here does not contact a payment provider or move money.</p>
+            <form id="demoDonationForm">
+               <label for="donationAmount">Donation amount <span>UGX</span></label>
+               <div class="donation-amount-wrap">
+                  <span>UGX</span>
+                  <input id="donationAmount" name="amount" type="number" min="1" step="1" inputmode="numeric" placeholder="e.g. 10000" required/>
+               </div>
+               <fieldset class="network-picker">
+                  <legend>Select mobile money network</legend>
+                  <div class="network-options">
+                     <label class="network-option">
+                        <input type="radio" name="donationNetwork" value="MTN MoMo" required/>
+                        <span class="network-option-content">
+                           <span class="provider-logo provider-logo-mtn" aria-label="MTN">MTN</span>
+                           <span><strong>MTN MoMo</strong><small>Demo only</small></span>
+                        </span>
+                     </label>
+                     <label class="network-option">
+                        <input type="radio" name="donationNetwork" value="Airtel Money" required/>
+                        <span class="network-option-content">
+                           <span class="provider-logo provider-logo-airtel" aria-label="Airtel">airtel</span>
+                           <span><strong>Airtel Money</strong><small>Demo only</small></span>
+                        </span>
+                     </label>
+                  </div>
+               </fieldset>
+               <button class="donation-pay" type="submit"><i class="fas fa-arrow-right"></i> Continue <span>(demo)</span></button>
+            </form>
+            <p id="demoPaymentStatus" class="demo-payment-status" role="status" aria-live="polite"></p>
+            <p class="donation-manual-note">Real checkout is not connected yet. Never enter a mobile-money PIN on this website; live payments must use the provider’s secure prompt.</p>
+            <details class="manual-donation">
+               <summary>Make a real MTN transfer manually</summary>
+               <p>In your MTN MoMo menu, choose Send Money and send your chosen amount to this number:</p>
+               <div class="donation-recipient">
+                  <div>
+                     <span>MTN Mobile Money number — verify recipient before sending</span>
+                     <input id="donationNumber" type="text" value="0774880725" readonly aria-label="MTN Mobile Money number"/>
+                  </div>
+                  <button id="copyDonationNumber" type="button" class="donation-copy"><i class="fas fa-copy"></i> Copy number</button>
+               </div>
+               <p id="donationCopyStatus" class="donation-copy-status" role="status" aria-live="polite"></p>
+               <p class="donation-recipient-name">Confirm the recipient name is <strong>John Lwanga</strong> before approving the transfer.</p>
+               <p class="donation-airtel"><strong>Airtel Money:</strong> The organization has not set up an Airtel receiving account yet. The Airtel option above is only a demo.</p>
+            </details>
          </div>
       </div>
       <!-- SUPPORT OUR WORK -->
@@ -468,7 +521,7 @@
                   <div class="sptag"><i class="fas fa-heart me-1"></i>Stand with rural communities</div>
                   <h2 class="sptitle">Help bring essential care <span>closer</span></h2>
                   <p class="spdesc">Your support helps Rural Health Team Uganda take consultations, diagnostic equipment and health education to families who may have difficulty reaching care.</p>
-                  <a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="btn-red"><i class="fas fa-heart"></i>Ask How to Support Us</a>
+                  <a href="#donationDialog" data-donation-open class="btn-red"><i class="fas fa-heart"></i>Choose How to Donate</a>
                </div>
                <div class="col-lg-6" data-aos="fade-left">
                   <div class="spimgw">
@@ -783,7 +836,7 @@
                      <p>Rural Health Team works alongside community partners, including Rotary Clubs of Tororo and Eugene, to support outreach with diagnostic and transport equipment.</p>
                   </div>
                   <div class="impact-callout-actions">
-                     <a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="btn-red"><i class="fas fa-heart"></i>Support This Work</a>
+                     <a href="#donationDialog" data-donation-open class="btn-red"><i class="fas fa-heart"></i>Support This Work</a>
                      <a href="#contact-section" class="impact-contact-link">Ask us about our impact <i class="fas fa-arrow-right"></i></a>
                   </div>
                </div>
