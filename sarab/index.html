@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="author" content="Rural Health Team Uganda">
+      <meta name="description" content="Explore Rural Health Team Uganda's community health programs and ways to support rural healthcare.">
+      <title>Rural Health Team Uganda</title>
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"/>
+      <!-- Bootstrap 5.3 -->
+      <link href="css/bootstrap.min.css" rel="stylesheet"/>
+      <!-- AOS Animate on Scroll -->
+      <link href="css/aos.css" rel="stylesheet"/>
+      <!-- Swiper -->
+      <link href="css/swiper-bundle.min.css" rel="stylesheet"/>
+      <!-- all min css -->
+      <link rel="stylesheet" href="css/all.min.css"/>
+      <!-- magnific CSS -->
+      <link rel="stylesheet" href="css/magnific-popup.css"/>
+      <!-- Style CSS -->
+      <link rel="stylesheet" href="css/style.css" />
+   </head>
+   <body>
+      <!-- ============================================================
+         TOP BAR
+         ============================================================ -->
+      <div id="topbar">
+         <div class="container">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+               <div class="top-contact d-flex flex-wrap">
+                  <span><i class="fas fa-phone-alt"></i>+256 785 266203</span>
+                  <span><i class="fas fa-envelope"></i>ruralhealthteam141@gmail.com</span>
+                  <span><i class="fas fa-map-marker-alt"></i>Tororo - Malaba Highway, Tororo, Uganda</span>
+               </div>
+               <div class="d-flex align-items-center gap-3">
+                  <span class="ttag"><i class="fas fa-heart me-1"></i>TOGETHER WE CAN!</span>
+                  <div class="tsoc">
+                     <a href="https://www.facebook.com/p/Rural-health-team-Tororo-100079256095841/" aria-label="Rural Health Team on Facebook"><i class="fab fa-facebook-f"></i></a>
+                     <a href="#" aria-label="Instagram link coming soon"><i class="fab fa-instagram"></i></a>
+                     <a href="#" aria-label="TikTok link coming soon"><i class="fab fa-tiktok"></i></a>
+                     <a href="https://youtu.be/lwqgOzFw7jo?si=9psy3YhIUBndV5so" aria-label="Rural Health Team on YouTube"><i class="fab fa-youtube"></i></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ============================================================
+         NAVBAR
+         ============================================================ -->
+      <nav class="navbar navbar-expand-lg" id="nav">
+         <div class="container">
+            <a class="navbar-brand" href="#">
+               <div class="blogo">
+                  <div class="bico"><img src="./img/logo.jpeg" alt="" srcset=""></i></div>
+                  <div>
+                     <div class="bname">RURAL<span>HEALTH</span></div>
+                     <div class="bsub" style="color: blue;">TEAM UGANDA</div>
+                  </div>
+               </div>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+            <i class="fas fa-bars" style="color:var(--primary);font-size:1.35rem;"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navmenu">
+               <ul class="navbar-nav mx-auto">
+                  <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#menu">Programs</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#chefs">Team</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#impact">Project Impact</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#contact-section">Contact</a></li>
+               </ul>
+               <div class="d-flex align-items-center gap-1">
+                  <!-- FIX 1: Search button -->
+                  <button id="navSearchBtn" title="Search"><i class="fas fa-search"></i></button>
+                  <a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="nav-link nav-cta"><i class="fas fa-heart me-1"></i>DONATE NOW</a>
+               </div>
+            </div>
+         </div>
+      </nav>
+      <!-- ============================================================
+         FIX 1 � SEARCH OVERLAY POPUP
+         ============================================================ -->
+      <div id="searchOv">
+         <button class="sovclose" id="searchClose"><i class="fas fa-times"></i></button>
+         <div class="sovbox">
+            <h4>Find a health program</h4>
+            <div class="sovinput">
+               <input type="text" id="searchInput" placeholder="Search our programs..." autocomplete="off"/>
+               <button><i class="fas fa-search"></i></button>
+            </div>
+            <!-- Categories inside search box -->
+            <div class="sovcats">
+               <div class="sovcat active" data-cat="all">
+                  <img src="img/more/10.jpg" alt=""/>All Programs
+               </div>
+               <div class="sovcat" data-cat="clinical">
+                  <img src="img/more/10.jpg" alt=""/>Clinical Care
+               </div>
+               <div class="sovcat" data-cat="mobile">
+                  <img src="img/more/13.jpg" alt=""/>Mobile Outreach
+               </div>
+               <div class="sovcat" data-cat="maternal-support">
+                  <img src="img/more/11.jpg" alt=""/>Maternal Support
+               </div>
+               <div class="sovcat" data-cat="maternal">
+                  <img src="img/more/2.jpg" alt=""/>Maternal &amp; Child Health
+               </div>
+               <div class="sovcat" data-cat="schools">
+                  <img src="img/more/12.jpg" alt=""/>School Health
+               </div>
+               <div class="sovcat" data-cat="education">
+                  <img src="img/more/6.jpg" alt=""/>Health Education
+               </div>
+            </div>
+            <div class="sovtrend">
+               <p><i class="fas fa-fire me-1" style="color:var(--secondary);"></i>Trending Searches</p>
+               <span class="ttag">Mobile clinic</span>
+               <span class="ttag">Maternal health</span>
+               <span class="ttag">School programs</span>
+               <span class="ttag">Family support</span>
+               <span class="ttag">Community outreach</span>
+               <span class="ttag">Health education</span>
+            </div>
+         </div>
+      </div>
+      <!-- ============================================================
+         HERO
+         ============================================================ -->
+      <section id="hero">
+         <div class="ngo-slider" aria-label="Rural Health Team Uganda highlights">
+            <div class="ngo-slide active" style="--slide-image:url('../img/111.jpg');">
+               <div class="ngo-overlay"></div>
+               <div class="container ngo-slide-content">
+                  <div class="ngo-copy">
+                     <span class="ngo-eyebrow"><i class="fas fa-heartbeat"></i> Together for healthier communities</span>
+                     <h1>Compassion in action.<br/><span>Health for every family.</span></h1>
+                     <p>We work with communities in and around Tororo to improve access to essential healthcare and build a healthier future.</p>
+                     <div class="ngo-actions">
+                        <a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="ngo-btn ngo-btn-primary">Support Our Work <i class="fas fa-arrow-right"></i></a>
+                        <a href="#about" class="ngo-btn ngo-btn-light">Discover Our Story</a>
+                     </div>
+                  </div>
+                  <div class="ngo-impact-card">
+                     <span>Community reach</span>
+                     <strong>Making care accessible</strong>
+                     <div class="ngo-impact-line"><i></i></div>
+                  </div>
+               </div>
+            </div>
+            <div class="ngo-slide" style="--slide-image:url('../img/about2.jpg');">
+               <div class="ngo-overlay"></div>
+               <div class="container ngo-slide-content">
+                  <div class="ngo-copy">
+                     <span class="ngo-eyebrow"><i class="fas fa-hands-helping"></i> Local solutions, lasting impact</span>
+                     <h1>Stronger communities<br/><span>start with people.</span></h1>
+                     <p>Through outreach, education and local partnerships, we empower families to protect their wellbeing and thrive.</p>
+                     <div class="ngo-actions">
+                        <a href="#menu" class="ngo-btn ngo-btn-primary">Explore Our Programs <i class="fas fa-arrow-right"></i></a>
+                        <a href="#chefs" class="ngo-btn ngo-btn-light">Meet the Team</a>
+                     </div>
+                  </div>
+                  <div class="ngo-impact-card ngo-impact-card-yellow">
+                     <span>Our promise</span>
+                     <strong>Care that reaches everyone</strong>
+                     <div class="ngo-impact-line"><i></i></div>
+                  </div>
+               </div>
+            </div>
+            <div class="ngo-slide" style="--slide-image:url('../img/banner-img.jpg');">
+               <div class="ngo-overlay"></div>
+               <div class="container ngo-slide-content">
+                  <div class="ngo-copy">
+                     <span class="ngo-eyebrow"><i class="fas fa-seedling"></i> Hope grows with your support</span>
+                     <h1>Be part of a healthier<br/><span>Uganda.</span></h1>
+                     <p>Your generosity helps us bring prevention, education and quality health services closer to rural communities.</p>
+                     <div class="ngo-actions">
+                        <a href="mailto:ruralhealthteam141@gmail.com?subject=Donation%20to%20Rural%20Health%20Team%20Uganda" class="ngo-btn ngo-btn-primary">Ask How to Donate <i class="fas fa-arrow-right"></i></a>
+                        <a href="#blog" class="ngo-btn ngo-btn-light">Read Our Stories</a>
+                     </div>
+                  </div>
+                  <div class="ngo-impact-card ngo-impact-card-green">
+                     <span>Give with purpose</span>
+                     <strong>Every contribution matters</strong>
+                     <div class="ngo-impact-line"><i></i></div>
+                  </div>
+               </div>
+            </div>
+            <button class="ngo-arrow ngo-prev" type="button" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="ngo-arrow ngo-next" type="button" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+            <div class="ngo-dots" aria-label="Choose slide">
+               <button class="active" type="button" aria-label="Slide 1"></button>
+               <button type="button" aria-label="Slide 2"></button>
+               <button type="button" aria-label="Slide 3"></button>
+            </div>
+         </div>
+      </section>
+      <!-- MARQUEE -->
+      <div class="mqsec">
+         <div class="mqtrack">
+            <div class="mqitem"><i class="fas fa-circle"></i>Community-first care</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Mobile medical outreach</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Community health support</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Maternal &amp; child health</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>School health programs</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Health education</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Care for rural communities</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Community-first care</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Mobile medical outreach</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Community health support</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Maternal &amp; child health</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>School health programs</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Health education</div>
+            <div class="mqitem"><i class="fas fa-circle"></i>Care for rural communities</div>
+         </div>
+      </div>
+      <!-- CATEGORY -->
+      <section id="category">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl">What We Offer</span>
+               <h2 class="stitle">Explore Our <span>Programs</span></h2>
+               <div class="sline"></div>
+               <p class="sdesc mx-auto" style="max-width:480px;">Choose a program to see how Rural Health Team Uganda is bringing care and health information closer to communities.</p>
+            </div>
+            <div class="row g-3 justify-content-center">
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="0">
+                  <div class="catcard active" data-filter="all">
+                     <img class="catimg" src="img/more/10.jpg" alt="Clinical care"/>
+                     <div class="catnm">All Programs</div>
+                     <div class="catct">Explore our work</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="70">
+                  <div class="catcard" data-filter="clinical">
+                     <img class="catimg" src="img/more/10.jpg" alt="Clinical care"/>
+                     <div class="catnm">Clinical Care</div>
+                     <div class="catct">Clinic services</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="140">
+                  <div class="catcard" data-filter="mobile">
+                     <img class="catimg" src="img/more/13.jpg" alt="Mobile medical van"/>
+                     <div class="catnm">Mobile Outreach</div>
+                     <div class="catct">Care that travels</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="210">
+                  <div class="catcard" data-filter="maternal-support">
+                     <img class="catimg" src="img/more/11.jpg" alt="Community health outreach"/>
+                     <div class="catnm">Maternal Support</div>
+                     <div class="catct">Support for families</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="280">
+                  <div class="catcard" data-filter="maternal">
+                     <img class="catimg" src="img/more/2.jpg" alt="Community health discussion"/>
+                     <div class="catnm">Maternal &amp; Child Health</div>
+                     <div class="catct">Support for families</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="350">
+                  <div class="catcard" data-filter="schools">
+                     <img class="catimg" src="img/more/12.jpg" alt="School health initiative"/>
+                     <div class="catnm">School Health</div>
+                     <div class="catct">Health for students</div>
+                  </div>
+               </div>
+               <div class="col-6 col-sm-4 col-md-3 col-lg-2" data-aos="zoom-in" data-aos-delay="420">
+                  <div class="catcard" data-filter="education">
+                     <img class="catimg" src="img/more/6.jpg" alt="Community health education"/>
+                     <div class="catnm">Health Education</div>
+                     <div class="catct">Knowledge for health</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- ABOUT -->
+      <section id="about">
+         <div class="container">
+            <div class="row align-items-center g-5">
+               <div class="col-lg-5" data-aos="fade-right">
+                  <div class="astack">
+                     <div class="amain"><img src="img/about1.jpg" alt="Community health workers meeting with local partners"/></div>
+                     <div class="asm"><img src="img/about2.jpg" alt="Students taking part in a school health activity"/></div>
+                  </div>
+               </div>
+               <div class="col-lg-7" data-aos="fade-left">
+                  <span class="slbl">Our Story</span>
+                  <h2 class="stitle text-start">Bringing care closer<br/>to rural <span>families</span></h2>
+                  <div class="sline lft"></div>
+                  <p class="sdesc mb-4">Rural Health Team Uganda works to make essential healthcare more accessible in and around Tororo. Alongside a stationary clinic, mobile outreach teams travel to rural communities and schools with consultations, diagnostic support, medicines and health education.</p>
+                  <div class="mb-4">
+                     <div class="fti">
+                        <div class="ftico r"><i class="fas fa-leaf"></i></div>
+                        <div>
+                           <h6>Care within reach</h6>
+                           <p>The team provides outpatient consultations, basic diagnostic support and essential medicines through its clinic and community outreaches.</p>
+                        </div>
+                     </div>
+                     <div class="fti">
+                        <div class="ftico y"><i class="fas fa-baby"></i></div>
+                        <div>
+                           <h6>Maternal &amp; child health</h6>
+                           <p>Services include antenatal outreach, prenatal ultrasound scans, safe delivery kits and family planning support.</p>
+                        </div>
+                     </div>
+                     <div class="fti">
+                        <div class="ftico g"><i class="fas fa-shipping-fast"></i></div>
+                        <div>
+                           <h6>Community partnerships</h6>
+                           <p>Local partners, including Rotary Clubs of Tororo and Eugene, have supported outreach with ultrasound machines and transport equipment.</p>
+                        </div>
+                     </div>
+                  </div>
+                  <a href="#menu" class="btn-red"><i class="fas fa-book-open"></i>Explore Our Programs</a>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- ============================================================
+         MENU � FIX 3 (filter works) + FIX 4 (plus opens popup)
+         ============================================================ -->
+      <section id="menu">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl">Care in action</span>
+               <h2 class="stitle">Our Health <span>Programs</span></h2>
+               <div class="sline"></div>
+               <p class="sdesc mx-auto" style="max-width:560px;">Explore the services bringing essential care, maternal support and health education closer to families in and around Tororo. Select a program to learn more and find out how you can support it.</p>
+            </div>
+            <div class="text-center mb-4" data-aos="fade-up">
+               <button class="filtbtn active" data-f="all">All</button>
+               <button class="filtbtn" data-f="clinical">Clinical Care</button>
+               <button class="filtbtn" data-f="mobile">Mobile Outreach</button>
+               <button class="filtbtn" data-f="maternal-support">Maternal Support</button>
+               <button class="filtbtn" data-f="maternal">Maternal &amp; Child Health</button>
+               <button class="filtbtn" data-f="schools">School Health</button>
+               <button class="filtbtn" data-f="education">Health Education</button>
+            </div>
+            <div class="row g-4" id="mgrid">
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="clinical" data-aos="fade-up">
+                  <div class="mcard" role="button" tabindex="0" aria-label="View details about Outpatient Clinic Care"
+                     data-detail-img="img/more/9.jpg"
+                     data-title="Outpatient Clinic Care"
+                     data-cat="Everyday Care"
+                     data-desc="Rural Health Team Uganda provides outpatient consultations, basic diagnostic support and essential medicines through its stationary clinic on the Tororo–Malaba Highway. The team works to make reliable care easier to reach for individuals and families.">
+                     <div class="mimg">
+                        <img src="img/more/10.jpg" alt="A clinician supporting a patient"/>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat">Everyday Care</div>
+                        <div class="mtit">Outpatient Clinic Care</div>
+                        <div class="mdesc">Outpatient consultations, basic diagnostics and essential medicines for local families.</div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="mobile" data-aos="fade-up" data-aos-delay="80">
+                  <div class="mcard" role="button" tabindex="0" aria-label="View details about Mobile Medical Van and Community Outreaches"
+                     data-detail-img="img/more/8.jpg"
+                     data-title="Mobile Medical Van &amp; Community Outreaches"
+                     data-cat="Care That Travels"
+                     data-desc="The mobile medical van and outreach team bring consultations, basic diagnostic services and medicines closer to villages that are far from routine care. Motorcycles and community partnerships help the team reach more remote locations.">
+                     <div class="mimg">
+                        <img src="img/more/13.jpg" alt="Rural Health Team's mobile medical van"/>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat">Care That Travels</div>
+                        <div class="mtit">Mobile Medical Van &amp; Outreaches</div>
+                        <div class="mdesc">Taking consultations, basic diagnostics and essential care to underserved villages.</div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="maternal-support" data-aos="fade-up" data-aos-delay="160">
+                  <div class="mcard" role="button" tabindex="0" aria-label="View details about Family Planning and Safe Delivery Support"
+                     data-detail-img="img/more/1.jpg"
+                     data-title="Family Planning &amp; Safe Delivery Support"
+                     data-cat="Maternal Support"
+                     data-desc="Rural Health Team's maternal and child health programs include safe delivery kits, family planning support and prenatal ultrasound through outreach. Contact the team to ask about current service availability.">
+                     <div class="mimg">
+                        <img src="img/more/11.jpg" alt="Health workers speaking with community members"/>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat">Maternal Support</div>
+                        <div class="mtit">Family Planning &amp; Safe Delivery Support</div>
+                        <div class="mdesc">Maternal health outreach includes family planning support and safe delivery kits.</div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="maternal" data-aos="fade-up">
+                  <div class="mcard" role="button" tabindex="0" aria-label="View details about Maternal and Child Health"
+                     data-detail-img="img/more/9.jpg"
+                     data-title="Maternal &amp; Child Health"
+                     data-cat="Healthy Beginnings"
+                     data-desc="Maternal and child health outreach helps families access health information and connect with essential services. The team supports community-based care and encourages expectant mothers and caregivers to seek qualified care throughout pregnancy and childhood.">
+                     <div class="mimg">
+                        <img src="img/more/2.jpg" alt="Community health discussion"/>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat">Healthy Beginnings</div>
+                        <div class="mtit">Maternal &amp; Child Health</div>
+                        <div class="mdesc">Helping mothers, caregivers and children connect with essential health support.</div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="schools" data-aos="fade-up" data-aos-delay="80">
+                  <div class="mcard" role="button" tabindex="0" aria-label="View details about School Health Programs"
+                     data-detail-img="img/more/14.jpg"
+                     data-title="School Health Programs"
+                     data-cat="Health at School"
+                     data-desc="School outreach brings health education and practical support to young people. Programs include age-appropriate health information and menstrual health support, helping students learn, ask questions and stay engaged in school.">
+                     <div class="mimg">
+                        <img src="img/more/12.jpg" alt="Students taking part in a school health initiative"/>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat">Health at School</div>
+                        <div class="mtit">School Health Programs</div>
+                        <div class="mdesc">Health education and menstrual health support that help students thrive.</div>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-4 mwrap" data-c="education" data-aos="fade-up" data-aos-delay="160">
+                  <div class="mcard" role="button" tabindex="0" aria-label="View details about Community Health Education"
+                     data-detail-img="img/more/7.jpg"
+                     data-title="Community Health Education"
+                     data-cat="Knowledge for Health"
+                     data-desc="Community health education gives people practical information they can use to protect their wellbeing. Through local outreach and conversations with health workers, families can learn about prevention, available services and when to seek care.">
+                     <div class="mimg">
+                        <img src="img/more/6.jpg" alt="Community members gathered for a health outreach"/>
+                     </div>
+                     <div class="mbody">
+                        <div class="mcat">Knowledge for Health</div>
+                        <div class="mtit">Community Health Education</div>
+                        <div class="mdesc">Local conversations that make health information and services easier to understand.</div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- end #mgrid -->
+            <div class="text-center mt-5"><a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="btn-red"><i class="fas fa-heart"></i>Support Our Programs</a></div>
+         </div>
+      </section>
+	  
+	  
+      <!-- Program detail popup -->
+      <div id="menuPop" role="dialog" aria-modal="true" aria-labelledby="mpTitle">
+         <div class="mpbox">
+            <button class="mpclose" id="mpClose" aria-label="Close program details"><i class="fas fa-times"></i></button>
+            <div class="mpimg"><img id="mpImg" src="" alt=""/></div>
+            <div class="mpbody">
+               <div id="mpCat"></div>
+               <div id="mpTitle"></div>
+               <div id="mpDesc"></div>
+               <a class="mpaddcart" id="mpDonate" href="mailto:ruralhealthteam141@gmail.com?subject=Support%20a%20Rural%20Health%20Team%20Uganda%20program"><i class="fas fa-heart"></i>Donate to this Program</a>
+               <p class="mpdonate-note">Contact our team to arrange your contribution.</p>
+            </div>
+         </div>
+      </div>
+      <!-- SUPPORT OUR WORK -->
+      <section id="special">
+         <div class="spbg"></div>
+         <div class="container" style="position:relative;z-index:2;">
+            <div class="row align-items-center g-5">
+               <div class="col-lg-6" data-aos="fade-right">
+                  <div class="sptag"><i class="fas fa-heart me-1"></i>Stand with rural communities</div>
+                  <h2 class="sptitle">Help bring essential care <span>closer</span></h2>
+                  <p class="spdesc">Your support helps Rural Health Team Uganda take consultations, diagnostic equipment and health education to families who may have difficulty reaching care.</p>
+                  <a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="btn-red"><i class="fas fa-heart"></i>Ask How to Support Us</a>
+               </div>
+               <div class="col-lg-6" data-aos="fade-left">
+                  <div class="spimgw">
+                     <div class="spglow"></div>
+                     <img src="img/more/13.jpg" alt="Rural Health Team mobile medical van supporting community outreach"/>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+	  
+      <!-- ============================================================
+         GALLERY � FIX 7 (click opens detail popup)
+         ============================================================ -->
+      <section id="gallery">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl">Care in action</span>
+               <h2 class="stitle">A closer look at <span>our work</span></h2>
+               <div class="sline"></div>
+            </div>
+            <div class="ggrid" data-aos="fade-up">
+               <div class="gitem"
+                  data-gi="0"
+                  data-gimg="img/more/13.jpg"
+                  data-gtitle="Mobile Medical Outreach"
+                  data-gdesc="The mobile medical van brings health services and portable equipment closer to communities beyond the clinic.">
+                  <img src="img/more/13.jpg" alt="Mobile medical van at a community outreach"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> Mobile Medical Outreach</span></div>
+               </div>
+               <div class="gitem"
+                  data-gi="1"
+                  data-gimg="img/more/8.jpg"
+                  data-gtitle="Motorcycle Outreach"
+                  data-gdesc="Motorcycles help outreach teams travel between rural communities and support delivery of essential healthcare.">
+                  <img src="img/more/8.jpg" alt="Community members and motorcycles used for outreach"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> Motorcycle Outreach</span></div>
+               </div>
+               <div class="gitem"
+                  data-gi="2"
+                  data-gimg="img/more/10.jpg"
+                  data-gtitle="Clinical Care"
+                  data-gdesc="The clinic provides outpatient consultations, basic diagnostic support and essential medicines for local families.">
+                  <img src="img/more/10.jpg" alt="Health worker providing clinical support"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> Clinical Care</span></div>
+               </div>
+               <div class="gitem"
+                  data-gi="3"
+                  data-gimg="img/more/12.jpg"
+                  data-gtitle="School Health"
+                  data-gdesc="School programs share health education and provide practical menstrual health support for young people.">
+                  <img src="img/more/12.jpg" alt="Students taking part in a school health program"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> School Health</span></div>
+               </div>
+               <div class="gitem"
+                  data-gi="4"
+                  data-gimg="img/more/6.jpg"
+                  data-gtitle="Community Health Outreach"
+                  data-gdesc="Community outreach helps connect families with health information and services in their local area.">
+                  <img src="img/more/6.jpg" alt="Community members gathered during a health outreach"/>
+                  <div class="gover"><span><i class="fas fa-expand-alt"></i> Community Health Outreach</span></div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- FIX 7 � GALLERY POPUP -->
+      <div id="galPop">
+         <div class="gpbox">
+            <button class="gpclose" id="gpClose"><i class="fas fa-times"></i></button>
+            <img id="gpImg" src="" alt=""/>
+            <div class="gpcap">
+               <h5 id="gpTitle"></h5>
+               <p id="gpDesc"></p>
+            </div>
+            <div class="gpnav">
+               <button id="gpPrev"><i class="fas fa-chevron-left me-1"></i>Prev</button>
+               <button id="gpNext">Next <i class="fas fa-chevron-right ms-1"></i></button>
+            </div>
+         </div>
+      </div>
+	  
+	  
+      <!-- HOW WE WORK -->
+      <section id="history">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl">Our Approach</span>
+               <h2 class="stitle">How We <span>Work</span></h2>
+               <div class="sline"></div>
+               <p class="sdesc mx-auto" style="max-width:560px;">We combine clinic-based care with community outreach and partnerships to help make essential health services more accessible.</p>
+            </div>
+            <div class="timeline" data-aos="fade-up">
+               <div class="tli">
+                  <div class="tl-left">
+                     <div class="tlyear">Listen</div>
+                     <h5>Start with community needs</h5>
+                     <p>Outreach teams connect with rural communities and schools to bring health services and information closer to where people live.</p>
+                  </div>
+                  <div class="tl-center">
+                     <div class="tldot"></div>
+                  </div>
+                  <div class="tl-right">
+                     <div class="tlyear">Listen</div>
+                     <h5>Start with community needs</h5>
+                     <p>Outreach teams connect with rural communities and schools to bring health services and information closer to where people live.</p>
+                  </div>
+               </div>
+               <div class="tli">
+                  <div class="tl-left">
+                     <div class="tlyear">Deliver</div>
+                     <h5>Provide practical care</h5>
+                     <p>The clinic and mobile teams offer outpatient consultations, basic diagnostic support and essential medicines.</p>
+                  </div>
+                  <div class="tl-center">
+                     <div class="tldot"></div>
+                  </div>
+                  <div class="tl-right">
+                     <div class="tlyear">Deliver</div>
+                     <h5>Provide practical care</h5>
+                     <p>The clinic and mobile teams offer outpatient consultations, basic diagnostic support and essential medicines.</p>
+                  </div>
+               </div>
+               <div class="tli">
+                  <div class="tl-left">
+                     <div class="tlyear">Focus</div>
+                     <h5>Support health at every stage</h5>
+                     <p>Maternal and child health services, school health education and menstrual health support are part of the team's community programs.</p>
+                  </div>
+                  <div class="tl-center">
+                     <div class="tldot"></div>
+                  </div>
+                  <div class="tl-right">
+                     <div class="tlyear">Focus</div>
+                     <h5>Support health at every stage</h5>
+                     <p>Maternal and child health services, school health education and menstrual health support are part of the team's community programs.</p>
+                  </div>
+               </div>
+               <div class="tli">
+                  <div class="tl-left">
+                     <div class="tlyear">Partner</div>
+                     <h5>Work alongside local partners</h5>
+                     <p>Community partners, including Rotary Clubs of Tororo and Eugene, have supported the team with diagnostic and transport equipment.</p>
+                  </div>
+                  <div class="tl-center">
+                     <div class="tldot"></div>
+                  </div>
+                  <div class="tl-right">
+                     <div class="tlyear">Partner</div>
+                     <h5>Work alongside local partners</h5>
+                     <p>Community partners, including Rotary Clubs of Tororo and Eugene, have supported the team with diagnostic and transport equipment.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+	  
+      <!-- OUR TEAM -->
+      <section id="chefs">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl">The People Behind the Work</span>
+               <h2 class="stitle">A team serving <span>communities</span></h2>
+               <div class="sline"></div>
+               <p class="sdesc mx-auto" style="max-width:620px;">Rural Health Team Uganda brings together clinic and outreach staff to provide care, health education and practical support in Tororo and nearby communities.</p>
+            </div>
+            <div class="row g-4 justify-content-center mb-5">
+               <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+                  <article class="chcard">
+                     <div class="chimg">
+                        <img src="img/more/1.jpg" alt="Mr Samson, Rural Health Team President"/>
+                     </div>
+                     <div class="chbody">
+                        <div class="chnm">Mr Samson</div>
+                        <div class="chrole">President</div>
+                     </div>
+                  </article>
+               </div>
+               <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                  <article class="chcard">
+                     <div class="chimg">
+                        <img src="img/more/wil3.jpg" alt="Mr Wilbroad, Rural Health Team Coordinator"/>
+                     </div>
+                     <div class="chbody">
+                        <div class="chnm">Mr Wilbroad</div>
+                        <div class="chrole">Coordinator</div>
+                     </div>
+                  </article>
+               </div>
+               <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                  <article class="chcard">
+                     <div class="chimg">
+                        <img src="img/more/10.jpg" alt="Lwanga Samson, Rural Health Team Administrator"/>
+                     </div>
+                     <div class="chbody">
+                        <div class="chnm">Ful names</div>
+                        <div class="chrole">Administrator</div>
+                     </div>
+                  </article>
+               </div>
+               <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                  <article class="chcard">
+                     <div class="chimg">
+                        <img src="img/more/99.jpg" alt="Moses Lukwago, Rural Health Team Education Officer"/>
+                     </div>
+                     <div class="chbody">
+                        <div class="chnm">INNOCENT</div>
+                        <div class="chrole">Education Officer</div>
+                     </div>
+                  </article>
+               </div>
+            </div>
+            <div class="text-center">
+               <a href="#contact-section" class="btn-red"><i class="fas fa-envelope"></i>Contact Our Team</a>
+            </div>
+         </div>
+      </section>
+	  
+	  
+      <!-- LOCATION & CONTACT -->
+      <section id="hours">
+         <div class="hrsbg"></div>
+         <div class="container" style="position:relative;z-index:2;">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl" style="color:#a5d6bc;">Where We Work</span>
+               <h2 class="stitle" style="color:#fff;">Care rooted in <span style="color:var(--secondary);">Tororo</span></h2>
+               <div class="sline"></div>
+            </div>
+            <div class="row g-4 align-items-start">
+               <div class="col-lg-5" data-aos="fade-right">
+                  <div class="hrscard">
+                     <h5 style="color:#fff;margin-bottom:18px;font-family:'Poppins',sans-serif;font-size:.95rem;font-weight:700;"><i class="fas fa-map-marker-alt me-2" style="color:var(--secondary);"></i>Our location</h5>
+                     <p class="hrstime" style="line-height:1.8;">Rural Health Team's clinic is located along the Tororo–Malaba Highway in Tororo, Uganda. Mobile outreach teams also serve nearby rural communities and schools.</p>
+                  </div>
+               </div>
+               <div class="col-lg-3" data-aos="zoom-in">
+                  <div class="hrscta">
+                     <i class="fas fa-heart fa-2x mb-3" style="color:rgba(255,255,255,.8);"></i>
+                     <h4>Need more information?</h4>
+                     <p>Contact the team about services, partnerships or support.</p>
+                     <a href="#contact-section" class="btnw">Get in Touch</a>
+                  </div>
+               </div>
+               <div class="col-lg-4" data-aos="fade-left">
+                  <div class="hrscard">
+                     <h5 style="color:#fff;margin-bottom:18px;font-family:'Poppins',sans-serif;font-size:.95rem;font-weight:700;"><i class="fas fa-address-card me-2" style="color:var(--secondary);"></i>Contact</h5>
+                     <div class="hrsrow"><span class="hrsday"><i class="fas fa-phone me-2" style="color:var(--secondary);"></i>Phone</span><a class="hrstime" href="tel:+256785266203">+256 785 266203</a></div>
+                     <div class="hrsrow"><span class="hrsday"><i class="fas fa-envelope me-2" style="color:var(--secondary);"></i>Email</span><a class="hrstime" href="mailto:ruralhealthteam141@gmail.com">ruralhealthteam141@gmail.com</a></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+	  
+      <!-- PROJECT IMPACT -->
+      <section id="impact">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                  <span class="slbl">Care that reaches people</span>
+                  <h2 class="stitle">Our Project <span>Impact</span></h2>
+               <div class="sline"></div>
+                  <p class="sdesc mx-auto" style="max-width:650px;">Rural Health Team Uganda brings essential health services closer to communities in and around Tororo through clinic care, mobile outreach, maternal and child health support, and school programs.</p>
+            </div>
+               <div class="row g-4">
+                  <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+                     <article class="impact-card">
+                        <img src="img/more/10.jpg" alt="Health worker providing a clinical consultation"/>
+                        <div class="impact-card-body">
+                           <span class="impact-card-label">Everyday care</span>
+                           <h3>Clinic services close to home</h3>
+                           <p>Outpatient consultations, basic diagnostic support and essential medicines are available at the Rural Health Team clinic on the Tororo–Malaba Highway.</p>
+                        </div>
+                     </article>
+                  </div>
+                  <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+                     <article class="impact-card">
+                        <img src="img/more/13.jpg" alt="Rural Health Team's mobile medical van at an outreach"/>
+                        <div class="impact-card-body">
+                           <span class="impact-card-label">Care that travels</span>
+                           <h3>Mobile medical outreach</h3>
+                           <p>Outreach teams use a medical van and motorcycles to bring services and portable equipment to rural communities and trading centres.</p>
+                        </div>
+                     </article>
+                  </div>
+                  <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+                     <article class="impact-card">
+                        <img src="img/more/9.jpg" alt="Clinicians working together during community health care"/>
+                        <div class="impact-card-body">
+                           <span class="impact-card-label">Healthy beginnings</span>
+                           <h3>Maternal &amp; child health</h3>
+                           <p>Programs include antenatal outreach, prenatal ultrasound scans, safe delivery kits and family planning support for mothers and families.</p>
+                        </div>
+                     </article>
+                  </div>
+                  <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+                     <article class="impact-card">
+                        <img src="img/more/12.jpg" alt="Students participating in a school health initiative"/>
+                        <div class="impact-card-body">
+                           <span class="impact-card-label">Health at school</span>
+                           <h3>Education for young people</h3>
+                           <p>School programs combine health education with practical menstrual health support, helping students access information and stay engaged in learning.</p>
+                        </div>
+                     </article>
+                  </div>
+               </div>
+               <div class="impact-callout mt-5" data-aos="fade-up">
+                  <div>
+                     <span class="impact-card-label">Community partnerships</span>
+                     <h3>Local care, strengthened together</h3>
+                     <p>Rural Health Team works alongside community partners, including Rotary Clubs of Tororo and Eugene, to support outreach with diagnostic and transport equipment.</p>
+                  </div>
+                  <div class="impact-callout-actions">
+                     <a href="mailto:ruralhealthteam141@gmail.com?subject=Support%20Rural%20Health%20Team%20Uganda" class="btn-red"><i class="fas fa-heart"></i>Support This Work</a>
+                     <a href="#contact-section" class="impact-contact-link">Ask us about our impact <i class="fas fa-arrow-right"></i></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+      <!-- BLOG -->
+      <section id="blog">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl">Field notes &amp; updates</span>
+               <h2 class="stitle">Stories from the <span>Field</span></h2>
+               <div class="sline"></div>
+               <p class="sdesc mx-auto" style="max-width:620px;">These program stories describe the services and practical work behind rural healthcare in Tororo and surrounding communities. Personal testimonials are shared only with permission.</p>
+            </div>
+            <div class="row g-4">
+               <div class="col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="0">
+                  <div class="blcard">
+                     <div class="blimg">
+                        <img src="img/more/13.jpg" alt="Rural Health Team mobile medical van at an outreach"/>
+                     </div>
+                     <div class="blbody">
+                        <div class="bltag">Community story · Mobile outreach</div>
+                        <div class="bltit"><a href="#impact">Care that travels beyond the clinic</a></div>
+                        <p class="blsummary">The mobile medical van and outreach team bring consultations, basic diagnostic support and medicines closer to communities beyond the stationary clinic.</p>
+                        <a href="#impact" class="blmore">Explore the impact <i class="fas fa-arrow-right"></i></a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="80">
+                  <div class="blcard">
+                     <div class="blimg">
+                        <img src="img/more/9.jpg" alt="Health workers supporting a community clinic"/>
+                     </div>
+                     <div class="blbody">
+                        <div class="bltag">Community story · Maternal health</div>
+                        <div class="bltit"><a href="#impact">Antenatal care and support for families</a></div>
+                        <p class="blsummary">Antenatal outreach brings maternal health support closer to families, including prenatal ultrasound scans, safe delivery kits and family planning services.</p>
+                        <a href="#impact" class="blmore">Explore the impact <i class="fas fa-arrow-right"></i></a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="160">
+                  <div class="blcard">
+                     <div class="blimg">
+                        <img src="img/more/12.jpg" alt="Students taking part in a school health initiative"/>
+                     </div>
+                     <div class="blbody">
+                        <div class="bltag">Community story · School health</div>
+                        <div class="bltit"><a href="#impact">Health education and support at school</a></div>
+                        <p class="blsummary">School health activities provide young people with health education and practical menstrual health support in familiar learning environments.</p>
+                        <a href="#impact" class="blmore">Explore the impact <i class="fas fa-arrow-right"></i></a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="240">
+                  <div class="blcard">
+                     <div class="blimg">
+                        <img src="img/more/10.jpg" alt="Health worker providing a clinical consultation"/>
+                     </div>
+                     <div class="blbody">
+                        <div class="bltag">Community story · Clinic services</div>
+                        <div class="bltit"><a href="#impact">Everyday care along the Tororo–Malaba Highway</a></div>
+                        <p class="blsummary">The stationary clinic offers outpatient consultations, basic diagnostic support and essential medicines for local families.</p>
+                        <a href="#impact" class="blmore">Explore the impact <i class="fas fa-arrow-right"></i></a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="text-center mt-5">
+               <a href="mailto:ruralhealthteam141@gmail.com?subject=Share%20a%20Community%20Story" class="blmore">Share a community story <i class="fas fa-arrow-right"></i></a>
+            </div>
+         </div>
+      </section>
+	  
+      <!-- STAY CONNECTED -->
+      <section id="newsletter">
+         <div class="nlbg"></div>
+         <div class="container">
+            <div class="nlw text-center" data-aos="zoom-in">
+               <span class="slbl" style="color:rgba(255,255,255,.7);">Stay Connected</span>
+               <h2 class="mb-3" style="color:#fff;">Hear about our <span style="color:var(--secondary);">work</span></h2>
+               <p class="mb-4" style="color:rgba(255,255,255,.78);">Contact our team to ask about program updates, community partnerships or ways to support rural healthcare.</p>
+               <a class="nlbtn" href="mailto:ruralhealthteam141@gmail.com?subject=Rural%20Health%20Team%20Updates"><i class="fas fa-envelope me-1"></i>Email Our Team</a>
+            </div>
+         </div>
+      </section>
+	  
+      <!-- CONTACT -->
+      <section id="contact-section">
+         <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+               <span class="slbl">Get In Touch</span>
+               <h2 class="stitle">Let’s Start a <span>Conversation</span></h2>
+               <div class="sline"></div>
+               <p class="sdesc mx-auto" style="max-width:560px;">Questions, partnerships or a desire to support our work? Our team is ready to hear from you.</p>
+            </div>
+            <div class="contact-shell row g-0" data-aos="fade-up">
+               <div class="col-lg-4" data-aos="fade-right">
+                  <div class="ctdark">
+                     <span class="ct-kicker">Contact information</span>
+                     <h4>We’re here to help</h4>
+                     <p class="ctsub">Reach out and a member of our team will get back to you as soon as possible.</p>
+                     <div class="ctitem">
+                        <div class="cticon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="ctinfo"><strong>Visit Us</strong><span>Tororo–Malaba Highway, Tororo, Uganda</span></div>
+                     </div>
+                     <div class="ctitem">
+                        <div class="cticon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="ctinfo"><strong>Call Us</strong><a href="tel:+256785266203">+256 785 266203</a></div>
+                     </div>
+                     <div class="ctitem">
+                        <div class="cticon"><i class="fas fa-envelope"></i></div>
+                        <div class="ctinfo"><strong>Email Us</strong><a href="mailto:ruralhealthteam141@gmail.com">ruralhealthteam141@gmail.com</a></div>
+                     </div>
+                     <div class="ctsocrow">
+                        <a href="https://www.facebook.com/p/Rural-health-team-Tororo-100079256095841/" aria-label="Rural Health Team on Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram link coming soon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok link coming soon"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://youtu.be/lwqgOzFw7jo?si=9psy3YhIUBndV5so" aria-label="Rural Health Team on YouTube"><i class="fab fa-youtube"></i></a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-8" data-aos="fade-left">
+                  <div class="fcard">
+                     <div class="ctform-head">
+                        <span>Send us a message</span>
+                        <h3>How can we help?</h3>
+                     </div>
+                     <form id="contactForm" class="row g-3">
+                        <div class="col-sm-6"><label class="flbl" for="contactName">Your Name *</label><input id="contactName" name="name" type="text" class="fctrl" placeholder="Your full name" autocomplete="name" required/></div>
+                        <div class="col-sm-6"><label class="flbl" for="contactEmail">Email Address *</label><input id="contactEmail" name="email" type="email" class="fctrl" placeholder="you@example.com" autocomplete="email" required/></div>
+                        <div class="col-sm-6"><label class="flbl" for="contactPhone">Phone Number</label><input id="contactPhone" name="phone" type="tel" class="fctrl" placeholder="+256 000 000 000" autocomplete="tel"/></div>
+                        <div class="col-sm-6">
+                           <label class="flbl" for="contactSubject">Subject *</label>
+                           <select id="contactSubject" name="subject" class="fctrl" required>
+                              <option value="General inquiry">General inquiry</option>
+                              <option value="Volunteer">Volunteer</option>
+                              <option value="Donation support">Donation support</option>
+                              <option value="Community partnership">Community partnership</option>
+                              <option value="Program information">Program information</option>
+                           </select>
+                        </div>
+                        <div class="col-12"><label class="flbl" for="contactMessage">Message *</label><textarea id="contactMessage" name="message" class="fctrl" rows="5" placeholder="Write your message here..." required></textarea></div>
+                        <div class="col-12"><button type="submit" class="btn-red ct-send"><i class="fas fa-paper-plane"></i>Continue to Email</button></div>
+                     </form>
+                     <p class="mt-3 mb-0" style="font-size:.82rem;color:#777;">Your email app will open with your message addressed to our team. Nothing is sent from this page.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+	  
+      <!-- FOOTER -->
+      <footer>
+         <div class="container">
+            <div class="row g-5">
+               <div class="col-lg-4">
+                  <div class="fnm">RURAL HEALTH<span>TEAM UGANDA</span></div>
+                  <p class="fdesc">Rural Health Team Uganda works to bring essential healthcare closer to communities in and around Tororo through clinic services, mobile outreach and school health programs.</p>
+                  <div class="fsoc">
+                     <a href="https://www.facebook.com/p/Rural-health-team-Tororo-100079256095841/" aria-label="Rural Health Team on Facebook"><i class="fab fa-facebook-f"></i></a>
+                     <a href="#" aria-label="Instagram link coming soon"><i class="fab fa-instagram"></i></a>
+                     <a href="#" aria-label="TikTok link coming soon"><i class="fab fa-tiktok"></i></a>
+                     <a href="https://youtu.be/lwqgOzFw7jo?si=9psy3YhIUBndV5so" aria-label="Rural Health Team on YouTube"><i class="fab fa-youtube"></i></a>
+                  </div>
+               </div>
+               <div class="col-sm-6 col-lg-2">
+                  <div class="ftit">Quick Links</div>
+                  <ul class="flinks ps-0">
+                     <li><a href="#hero"><i class="fas fa-chevron-right"></i>Home</a></li>
+                     <li><a href="#about"><i class="fas fa-chevron-right"></i>About Us</a></li>
+                     <li><a href="#menu"><i class="fas fa-chevron-right"></i>Our Projects</a></li>
+                     <li><a href="#chefs"><i class="fas fa-chevron-right"></i>Our Team</a></li>
+                     <li><a href="#blog"><i class="fas fa-chevron-right"></i>Blog</a></li>
+                     <li><a href="#contact-section"><i class="fas fa-chevron-right"></i>Contact</a></li>
+                  </ul>
+               </div>
+               <div class="col-sm-6 col-lg-2">
+                  <div class="ftit">Our Services</div>
+                  <ul class="flinks ps-0">
+                     <li><a href="#menu"><i class="fas fa-chevron-right"></i>Outpatient Clinic Services</a></li>
+                     <li><a href="#menu"><i class="fas fa-chevron-right"></i>Mobile Medical Outreach</a></li>
+                     <li><a href="#menu"><i class="fas fa-chevron-right"></i>Basic Diagnostic Support</a></li>
+                     <li><a href="#menu"><i class="fas fa-chevron-right"></i>Maternal & Child Health (MCH)</a></li>
+                     <li><a href="#menu"><i class="fas fa-chevron-right"></i>School Programs</a></li>
+                  </ul>
+               </div>
+               <div class="col-lg-4">
+                  <div class="ftit">Get In Touch</div>
+                  <div class="fci">
+                     <div class="fciico"><i class="fas fa-map-marker-alt"></i></div>
+                     <div class="fciinfo"><strong>Address</strong>Tororo - Malaba Highway, Tororo, Uganda</div>
+                  </div>
+                  <div class="fci">
+                     <div class="fciico"><i class="fas fa-phone-alt"></i></div>
+                     <div class="fciinfo"><strong>Phone</strong><a href="tel:+256785266203">+256 785 266203</a></div>
+                  </div>
+                  <div class="fci">
+                     <div class="fciico"><i class="fas fa-envelope"></i></div>
+                     <div class="fciinfo"><strong>Email</strong><a href="mailto:ruralhealthteam141@gmail.com">ruralhealthteam141@gmail.com</a></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="fbot">
+            <div class="container">
+               <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                  <p>&copy; <span>Rural Health Team Uganda</span>. All rights reserved.</p>
+                  <!-- <div><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Cookies</a></div> -->
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!-- Floating cart -->
+      <!-- <div class="cartfl"><i class="fas fa-shopping-cart"></i><span>My Cart</span><div class="ccount" id="cartCount">0</div></div> -->
+      <!-- Back to top -->
+      <button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-chevron-up"></i></button>
+    
+	<!-- jQuery -->
+      <script src="js/jquery-3.7.1.min.js"></script>
+      <!-- Bootstrap 5 -->
+      <script src="js/bootstrap.bundle.min.js"></script>
+      <!-- AOS -->
+      <script src="js/aos.js"></script>
+      <!-- Swiper -->
+      <script src="js/swiper-bundle.min.js"></script>
+      <!-- CounterUp -->
+      <script src="js/jquery.magnific-popup.min.js"></script>
+      <!-- Main js -->
+      <script src="js/main.js"></script>
+   </body>
+</html>
