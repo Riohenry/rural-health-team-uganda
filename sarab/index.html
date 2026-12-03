@@ -980,9 +980,12 @@
                         <span>Send us a message</span>
                         <h3>How can we help?</h3>
                      </div>
-                     <form id="contactForm" class="row g-3">
+                     <form id="contactForm" class="row g-3" action="https://formsubmit.co/samsonlwanga2@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="New contact message from Rural Health Team Uganda"/>
+                        <input type="hidden" name="_template" value="table"/>
+                        <input type="text" name="_honey" style="display:none"/>
                         <div class="col-sm-6"><label class="flbl" for="contactName">Your Name *</label><input id="contactName" name="name" type="text" class="fctrl" placeholder="Your full name" autocomplete="name" required/></div>
-                        <div class="col-sm-6"><label class="flbl" for="contactEmail">Email Address *</label><input id="contactEmail" name="email" type="email" class="fctrl" placeholder="you@example.com" autocomplete="email" required/></div>
+                        <div class="col-sm-6"><label class="flbl" for="contactEmail">Email Address *</label><input id="contactEmail" name="_replyto" type="email" class="fctrl" placeholder="you@example.com" autocomplete="email" required/></div>
                         <div class="col-sm-6"><label class="flbl" for="contactPhone">Phone Number</label><input id="contactPhone" name="phone" type="tel" class="fctrl" placeholder="+256 000 000 000" autocomplete="tel"/></div>
                         <div class="col-sm-6">
                            <label class="flbl" for="contactSubject">Subject *</label>
@@ -995,9 +998,9 @@
                            </select>
                         </div>
                         <div class="col-12"><label class="flbl" for="contactMessage">Message *</label><textarea id="contactMessage" name="message" class="fctrl" rows="5" placeholder="Write your message here..." required></textarea></div>
-                        <div class="col-12"><button type="submit" class="btn-red ct-send"><i class="fas fa-paper-plane"></i>Continue to Email</button></div>
+                        <div class="col-12"><button type="submit" class="btn-red ct-send"><i class="fas fa-paper-plane"></i>Send Message</button></div>
                      </form>
-                     <p class="mt-3 mb-0" style="font-size:.82rem;color:#777;">Your email app will open with your message addressed to our team. Nothing is sent from this page.</p>
+                     <p class="mt-3 mb-0" style="font-size:.82rem;color:#777;">Your message will be sent to our team. The first submission may require us to confirm the activation email from FormSubmit.</p>
                   </div>
                </div>
             </div>

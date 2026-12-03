@@ -302,25 +302,6 @@ document.getElementById('copyDonationNumber').addEventListener('click', function
     });
 });
 
-var contactForm = document.getElementById('contactForm');
-if (contactForm) {
-    contactForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        var formData = new FormData(contactForm);
-        var subject = formData.get('subject');
-        var message = [
-            'Name: ' + formData.get('name'),
-            'Email: ' + formData.get('email'),
-            'Phone: ' + (formData.get('phone') || 'Not provided'),
-            '',
-            formData.get('message')
-        ].join('\n');
-        window.location.href = 'mailto:ruralhealthteam141@gmail.com?subject=' +
-            encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
-    });
-}
-
-
 var galPop = document.getElementById('galPop');
 var galData = [];
 var galIdx = 0;
